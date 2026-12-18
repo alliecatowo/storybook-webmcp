@@ -1,5 +1,7 @@
 # Storybook WebMCP
 
+[![CI](https://github.com/alliecatowo/storybook-webmcp/actions/workflows/test.yml/badge.svg)](https://github.com/alliecatowo/storybook-webmcp/actions/workflows/test.yml) [![Release](https://img.shields.io/github/v/release/alliecatowo/storybook-webmcp)](https://github.com/alliecatowo/storybook-webmcp/releases/latest) [![npm](https://img.shields.io/npm/v/storybook-addon-webmcp)](https://www.npmjs.com/package/storybook-addon-webmcp) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 **[Docs](https://alliecatowo.github.io/storybook-webmcp/)** · [npm](https://www.npmjs.com/package/storybook-addon-webmcp)
 
 **Your agent shouldn't have its own Storybook. It should work in yours.**
