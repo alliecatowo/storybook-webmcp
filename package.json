@@ -86,7 +86,7 @@
     "oxlint": "^1.98.0",
     "playwright": "^1.66.0",
     "storybook": "^10.6.2",
-    "storybook-addon-test-codegen": "^3.0.4",
+    "storybook-addon-test-codegen": "^4.1.0",
     "storybook-addon-webmcp": "workspace:*",
     "tsup": "^8.5.1",
     "vite": "^8.4.4",

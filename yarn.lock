@@ -5648,12 +5648,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"storybook-addon-test-codegen@npm:^3.0.4":
-  version: 3.0.4
-  resolution: "storybook-addon-test-codegen@npm:3.0.4"
+"storybook-addon-test-codegen@npm:^4.1.0":
+  version: 4.1.0
+  resolution: "storybook-addon-test-codegen@npm:4.1.0"
   peerDependencies:
-    storybook: ^0.0.0-0 || ^10.0.0 || ^10.0.0-0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0
-  checksum: 10c0/d21cefa40970658ac186861ccfb5d52dc70dfcebce66a718dfaada1d1b956ea4a51240f4eb0b48bd40343b5c3e1996d938162053c5c231f43178be4aa44dd04f
+    storybook: ^0.0.0-0 || ^10.1.0 || ^11.0.0-0
+  checksum: 10c0/5583933f80f3e0b14a1b2258f21ff0184debadceb963656ad9b6f11052f8ca37afa56554091343398151035bfde28aea36a601081b3c0d3e8c146373e18f7a23
   languageName: node
   linkType: hard
 
@@ -5714,7 +5714,7 @@ __metadata:
     react-router-dom: "npm:^7.18.7"
     react-transition-group: "npm:^4.4.5"
     storybook: "npm:^10.6.2"
-    storybook-addon-test-codegen: "npm:^3.0.4"
+    storybook-addon-test-codegen: "npm:^4.1.0"
     storybook-addon-webmcp: "workspace:*"
     styled-components: "npm:^6.7.0"
     stylis: "npm:^4.4.0"
